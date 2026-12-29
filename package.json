@@ -47,7 +47,7 @@
     "style-loader": "^4.0.0",
     "copy-webpack-plugin": "^13.0.1",
     "terser-webpack-plugin": "^5.3.14",
-    "css-minimizer-webpack-plugin": "^7.0.2",
+    "css-minimizer-webpack-plugin": "^8.0.0",
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^10.1.8",
     "prettier": "^3.6.2",
